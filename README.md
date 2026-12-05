@@ -127,3 +127,9 @@ Updated monthly. ⭐ Star the repo to get the next update.
 - The full list of all 746 AI and machine-learning employers (Excel, with sample titles, locations, remote counts and career links): [AI Hiring Companies](https://prostyropor.gumroad.com/l/kymfe)
 
 Found a company that shouldn't be here (agency, fake listing)? Open an issue.
+
+## Open datasets (free, Kaggle)
+- [Top hiring companies: US, UK, Germany (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-us-uk-germany-dec-2026)
+- [Companies hiring software engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-software-engineers-dec-2026)
+
+December offer: code **DEC20** takes 20% off any full list.
