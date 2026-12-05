@@ -129,6 +129,7 @@ Updated monthly. ⭐ Star the repo to get the next update.
 Found a company that shouldn't be here (agency, fake listing)? Open an issue.
 
 ## Open datasets (free, Kaggle)
+- [Companies hiring AI & ML engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-ai-and-ml-engineers-dec-2026): top 150 by open AI/ML roles
 - [Top hiring companies: US, UK, Germany (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-us-uk-germany-dec-2026)
 - [Companies hiring software engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-software-engineers-dec-2026)
 
